@@ -90,5 +90,9 @@ async def query_logs(query: str, account_id: str = DEFAULT_ACCOUNT_ID) -> str:
         return f"Error querying logs: {str(e)}"
 
 
-if __name__ == "__main__":
+def main():
+    """Main entry point for the MCP server."""
     mcp.run()
+
+if __name__ == "__main__":
+    main()
